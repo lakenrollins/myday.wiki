@@ -1,5 +1,4 @@
 
-![1000003640](https://github.com/user-attachments/assets/22128fcc-4b0b-4dcf-98f5-e6b8f7718f6c)
 
 
 
